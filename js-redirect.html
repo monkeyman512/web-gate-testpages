@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test page: redirect by script</title>
+</head>
+<body>
+<h1>This page forwards to another one</h1>
+<p>With scripts on, a browser goes on to <a href="https://example.com/">example.com</a>. A reader that stays sees this: wgstayedjs</p>
+<script>
+window.location.replace("https://example.com/");
+</script>
+</body>
+</html>
